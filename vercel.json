@@ -290,23 +290,6 @@
    "permanent": true
   },
   {
-   "source": "/:r(accessibility-statement/?)",
-   "has": [
-    {
-     "type": "query",
-     "key": "lang",
-     "value": "he"
-    }
-   ],
-   "destination": "/he/accessibility.html",
-   "permanent": true
-  },
-  {
-   "source": "/:r(accessibility-statement/?)",
-   "destination": "/accessibility.html",
-   "permanent": true
-  },
-  {
    "source": "/:r((?:among-top-israeli-law-firms|dg-alfa-international)/?)",
    "has": [
     {
@@ -365,6 +348,38 @@
   {
    "source": "/:r(%D7%93%D7%A8%D7%93%D7%99%D7%A7.*|דרדיק.*)",
    "destination": "/he/rankings.html",
+   "permanent": true
+  },
+  {
+   "source": "/:r(he/(?:%D7%94%D7%A6%D7%94%D7%A8%D7%AA-%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA|הצהרת-נגישות)(?:\\.html)?/?)",
+   "destination": "/he/accessibility.html",
+   "permanent": true
+  },
+  {
+   "source": "/:r((?:%D7%94%D7%A6%D7%94%D7%A8%D7%AA-%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA|הצהרת-נגישות)(?:\\.html)?/?)",
+   "destination": "/he/accessibility.html",
+   "permanent": true
+  },
+  {
+   "source": "/:r(he/(?:accessibility/?|accessibility-statement(?:\\.html)?/?))",
+   "destination": "/he/accessibility.html",
+   "permanent": true
+  },
+  {
+   "source": "/:r((?!accessibility\\.html$)(?:accessibility|accessibility-statement|AccessibiltyStatement|AccessibilityStatement|accessibilitystatement)(?:\\.html)?/?)",
+   "has": [
+    {
+     "type": "query",
+     "key": "lang",
+     "value": "he"
+    }
+   ],
+   "destination": "/he/accessibility.html",
+   "permanent": true
+  },
+  {
+   "source": "/:r((?!accessibility\\.html$)(?:accessibility|accessibility-statement|AccessibiltyStatement|AccessibilityStatement|accessibilitystatement)(?:\\.html)?/?)",
+   "destination": "/accessibility.html",
    "permanent": true
   },
   {
